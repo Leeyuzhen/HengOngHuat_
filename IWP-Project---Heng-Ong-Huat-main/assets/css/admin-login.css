@@ -1,0 +1,266 @@
+:root {
+    --body-font-family: "Segoe UI", Arial, sans-serif;
+    --body-color: #212529;
+    --body-bgcolor: #e9ecef;
+    --line-height: 1.5;
+    --primary-color: #ffffff;
+    --shadow: 0.4px 12px rgba(0, 0, 0, .3);
+    --form-bg: rgba(255, 255, 255, .1);
+    --form-border: rgba(255, 255, 255, .2);
+    --text-color-light: #fff;
+    --text-color-dark: #333;
+    --input-bg: transparent;
+    --input-border: rgba(255, 255, 255, .2);
+    --button-bg: #fff;
+    --accent-color: #fff;
+    --link-color: #fff;
+    --border-radius: 40px;
+    --form-width: 420px;
+    --form-padding: 30px 40px;
+    --blur-intensity: blur(20px);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: 
+        linear-gradient(135deg, var(--body-bgcolor) 0%, #d0d8e0 100%);
+    font-family: var(--body-font-family);
+    color: var(--body-color);
+    line-height: var(--line-height);
+}
+
+
+.wrapper {
+    width: 90%; 
+    max-width: 500px;        
+    min-width: 320px; 
+    max-width: var(--form-width);
+    background: var(--form-bg);
+    border: 2px solid var(--form-border);
+    backdrop-filter: var(--blur-intensity);
+    -webkit-backdrop-filter: var(--blur-intensity); 
+    color: var(--text-color-light);
+    border-radius: 30px;
+    padding: var(--form-padding);
+    box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+    
+    min-height: 580px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.wrapper:hover {
+    box-shadow: 
+        0 12px 40px rgba(0, 0, 0, 0.3),
+        inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+
+.wrapper h1 {
+    font-size: clamp(28px, 5vw, 36px);
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+
+.input-box {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 25px 0;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background: var(--input-bg);
+    border: 2px solid var(--input-border);
+    border-radius: var(--border-radius);
+    font-size: 16px;
+    color: var(--text-color-light);
+    padding: 20px 45px 20px 20px;
+    transition: all 0.3s ease;
+    font-family: var(--body-font-family);
+}
+
+.input-box input:focus {
+    outline: none;
+    border-color: rgba(255, 255, 255, 0.5);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.1);
+}
+
+.input-box input::placeholder {
+    color: #FFFFFFB3;
+}
+
+/* Input icon */
+.input-box i {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: var(--primary-color);
+    pointer-events: none;
+}
+
+
+.remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    margin: -10px 0 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.remember-forgot label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.remember-forgot label input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+}
+
+.remember-forgot a {
+    color: var(--link-color);
+    text-decoration: none;
+}
+
+.remember-forgot a:hover {
+    text-decoration: underline;
+}
+
+
+.wrapper .btn {
+    width: 100%;
+    height: 45px;
+    background: var(--button-bg);
+    border: none;
+    border-radius: var(--border-radius);
+    font-size: 16px;
+    color: var(--text-color-dark);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: var(--body-font-family);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .2),
+    inset 0 1px 0 rgba(255, 255, 255, .4);
+    margin-top: 10px;
+}
+
+.wrapper .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 
+        0 6px 20px rgba(0, 0, 0, .25),
+        inset 0 1px 0 rgba(255, 255, 255, .4);
+}
+
+.wrapper .register-link{
+  font-size: 14.5px;
+  text-align: center;
+  margin: 20px 0 15px;
+}
+
+.register-link p a{
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-link p a:hover{
+  text-decoration: underline;
+}
+
+
+
+@media (max-width: 374px) {
+    .wrapper {
+        padding: 20px 25px;
+        border-radius: 20px;
+    }
+    .wrapper h1 {
+        font-size: 24px;
+    }
+    
+    .input-box {
+        height: 45px;
+        margin: 20px 0;
+    }
+    
+    .input-box input {
+        padding: 15px 40px 15px 15px;
+        font-size: 15px;
+    }
+    
+    .btn {
+        height: 42px;
+        font-size: 15px;
+    }
+}
+
+
+@media (min-width: 1440px) {
+    :root {
+        --form-width: 500px;
+    }
+}
+
+@media print {
+    .wrapper {
+        background: white;
+        color: black;
+        border: 1px solid #ccc;
+        box-shadow: none;
+        backdrop-filter: none;
+    }
+    
+    .input-box input {
+        border: 1px solid #ccc;
+        color: black;
+    }
+    
+    .btn {
+        background: #f0f0f0;
+        color: black;
+    }
+}
+
+.nav-item.dropdown {
+    position: relative;
+}
+
+/* 2. 默认隐藏下拉列表 */
+.dropdown-menu {
+    display: none;             /* 初始隐藏 */
+    position: absolute;        /* 绝对定位，不撑开导航栏高度 */
+    top: 100%;                 /* 紧贴导航栏下方 */
+    left: 0;
+    background: rgba(66, 53, 41, 0.95); /* 使用你原本的 body-color 加透明度 */
+    min-width: 200px;
+    padding: 10px 0;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    z-index: 1000;
+    list-style: none;
+    backdrop-filter: blur(5px);
+}

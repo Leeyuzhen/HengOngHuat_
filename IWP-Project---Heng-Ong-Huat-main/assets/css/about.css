@@ -1,0 +1,26 @@
+/* About page */
+body {
+  background-image: url("../images/home/longg.png") !important;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.about-hero {
+  padding: 80px 20px 60px;
+  text-align: center;
+}
+
+.about-hero h1 {
+  font-family: var(--font-logo);
+  font-size: 3rem;
+  color: var(--bar-color);
+  margin-bottom: 20px;
+}
+
+.about-hero p {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  color: var(--bar-color);
+  line-height: 1.8;
+  opacity: 0.95;
+}

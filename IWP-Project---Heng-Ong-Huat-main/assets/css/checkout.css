@@ -1,0 +1,117 @@
+/* Checkout page - external CSS */
+.chk-container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.chk-container .form-box {
+  flex: 2;
+  min-width: 300px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.chk-container .summary-box {
+  flex: 1;
+  min-width: 260px;
+  height: fit-content;
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #e2e2e2;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.chk-container .form-box h2:first-child {
+  margin-top: 0;
+}
+
+.chk-container .form-box h2 {
+  margin-bottom: 15px;
+  color: #b68b5e;
+}
+
+.chk-container label {
+  display: block;
+  margin-top: 12px;
+  font-size: 14px;
+  color: #423529;
+}
+
+.chk-container input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.chk-container .row {
+  display: flex;
+  gap: 15px;
+}
+
+.chk-container .row div {
+  flex: 1;
+}
+
+.chk-container .btn-confirm {
+  margin-top: 25px;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #8E2E3E, #a73d4d);
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.chk-container .btn-confirm:hover {
+  opacity: 0.95;
+}
+
+.summary-box .item {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+}
+
+.summary-box .total {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.chk-container .form-box h2 {
+  color: #8E2E3E;
+  margin: 24px 0 12px;
+}
+
+.chk-container .summary-box h3 {
+  color: #8E2E3E;
+  margin-bottom: 20px;
+}
+
+.chk-container .summary-box .item {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.chk-container .summary-box .item.total {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.chk-container .summary-box .note {
+  margin-top: 16px;
+  font-size: 12px;
+  color: #888;
+}

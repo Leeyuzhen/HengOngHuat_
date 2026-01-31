@@ -1,0 +1,41 @@
+/* Home / Index page - external CSS */
+body.index-page {
+  background-image: url("../images/home/longg.png") !important;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.stats-section {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.stat-item {
+  text-align: center;
+  color: var(--bar-color, #efe0d4);
+}
+
+.stat-item .number {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.stat-item .label {
+  font-size: 0.95rem;
+}
+
+.portfolio-section-wrapper .box {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}

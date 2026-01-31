@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Style+Script&family=Anton&family=Playfair+Display:ital,wght@0,400;1,700&display=swap');
+
+.search-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto 40px auto;
+    width: 100%;
+    max-width: 900px;
+    padding: 0 20px;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-family: 'Georgia', serif;
+    border: 1px solid #ddd;
+    border-radius: 50px;
+    background-color: #fff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Soft, elegant shadow */
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* Subtle effect when clicking into the search bar */
+#searchInput:focus {
+    border-color: #d4a373; /* Matches your gold/badge theme */
+    box-shadow: 0 4px 20px rgba(212, 163, 115, 0.2);
+    transform: translateY(-2px); /* Slight lift effect */
+
+}
+
+/* Styling the placeholder text */
+#searchInput::placeholder {
+    color: #aaa;
+    font-style: italic;
+}
+
+/* Filter Bar */
+.filter-bar {
+    background: #ffffff;
+    padding: 15px 0;
+    border-top: 1px solid #ffffff;
+    border-bottom: 1px solid #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+}
+
+.filter-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.filters select {
+    padding: 8px 12px;
+    margin-right: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: 'Playfair Display', serif;
+    color: #333;
+
+}
+
+.container {
+    padding: 80px 20px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.decorative-heading {
+    font-size: 55px;
+    text-align: center;
+    color: #8E2E3E;
+    font-family: 'Style Script', cursive;
+    margin-bottom: 60px;
+}
+
+/* Flexbox: 3–4 packages per row, responsive by screen size */
+.package-card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: flex-start;
+}
+
+.package-card .package {
+    flex: 1 1 calc(33.333% - 27px);
+    min-width: 260px;
+    max-width: 100%;
+}
+
+@media (min-width: 1200px) {
+    .package-card .package {
+        flex: 1 1 calc(25% - 30px);
+        min-width: 260px;
+    }
+}
+
+@media (max-width: 899px) {
+    .package-card .package {
+        flex: 1 1 calc(50% - 20px);
+        min-width: 240px;
+    }
+}
+
+@media (max-width: 599px) {
+    .package-card .package {
+        flex: 1 1 100%;
+        min-width: 0;
+    }
+}
+
+.package {
+    background: #fff;
+    border: 1px solid #F9E3D8;
+    overflow: hidden; /* Clips the image to the card radius */
+    transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+    display: flex;
+    flex-direction: column;
+}
+
+.package:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 20px 40px rgba(142, 46, 62, 0.08);
+    border-color: #E29291;
+}
+/* Image Styling */
+.package-image-container {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.package-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures image covers area without stretching */
+    transition: transform 0.8s ease;
+}
+
+.package:hover .package-img {
+    transform: scale(1.1);
+}
+
+.package-content {
+    padding: 30px 20px;
+    text-align: center;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.heading {
+    font-size: 30px;
+    letter-spacing: 2px;
+    color: #8E2E3E;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.feature-list {
+    margin-bottom: 25px;
+}
+
+.feature-item {
+    font-size: 14px;
+    color: #777;
+    margin: 6px 0;
+    font-style: italic;
+}
+
+.price {
+    margin-top: auto;
+    font-size: 16px;
+    color: #E29291;
+    font-family: 'Anton', sans-serif;
+    letter-spacing: 1px;
+    padding-bottom: 20px;
+    animation: luxury-fade 3s infinite;
+}
+
+.button-details {
+    background: #8E2E3E;
+    color: #fff;
+    padding: 14px 0;
+    width: 100%;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-decoration: none;
+    transition: 0.3s ease;
+    border: 1px solid #8E2E3E;
+}
+
+.button-details:hover {
+    background: #fff;
+    color: #8E2E3E;
+}
+
+@keyframes luxury-fade {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.6; }
+}
+
+/* Responsive adjustment */
+
+.catalogue-empty {
+    text-align: center;
+    width: 100%;
+    grid-column: 1 / -1;
+    color: #8E2E3E;
+    padding: 50px 20px;
+}
+
+@media (max-width: 768px) {
+    .decorative-heading { font-size: 40px; }
+}

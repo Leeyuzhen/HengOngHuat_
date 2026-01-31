@@ -1,0 +1,55 @@
+/* Order confirmation / thank you page */
+.thanks {
+  max-width: 560px;
+  margin: 80px auto;
+  padding: 40px;
+  text-align: center;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  border: 1px solid #F9E3D8;
+}
+
+.thanks h1 {
+  color: #8E2E3E;
+  margin-bottom: 16px;
+}
+
+.thanks p {
+  color: #555;
+  line-height: 1.7;
+}
+
+.thanks .order-id {
+  font-weight: bold;
+  color: #423529;
+  margin: 20px 0;
+}
+
+.thanks .thanks-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.thanks a {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 12px 28px;
+  background: #8E2E3E;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.thanks a:hover {
+  opacity: 0.9;
+}
+
+.thanks a.btn-secondary {
+  background: #eee;
+  color: #333;
+}
